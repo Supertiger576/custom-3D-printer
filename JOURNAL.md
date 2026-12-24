@@ -6,4 +6,4 @@ Total hours so far: 0
 
 - [ ] Finish a custom 3D printer
 
-#### December 23rd | 24th: Made this repository
+### December 23rd | 24th: Made this repository
